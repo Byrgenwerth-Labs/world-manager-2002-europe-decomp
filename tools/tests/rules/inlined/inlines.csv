@@ -1,0 +1,8 @@
+header,name,first,last
+ai/ai_row.c,RowShown,10,12
+ai/ai_row.c,RowNotNoted,20,20
+ai/ai_row.c,RowPlain,30,31
+ai/ai_row.c,RowOrdinary,40,40
+ai/ai_row.c,RowNotInline,50,50
+ai/ai_row.c,RowGlobal,60,60
+ai/ai_oth.c,RowElsewhere,70,70

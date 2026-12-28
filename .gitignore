@@ -1,0 +1,6 @@
+# the executable is yours to supply; nothing from it is committed
+orig/*
+!orig/README.md
+include/*_data.h
+build/
+__pycache__/

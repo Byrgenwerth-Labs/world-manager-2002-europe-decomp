@@ -1,0 +1,11 @@
+{
+  "compilers": "~/ps2-compilers",
+  "cc": "ee-gcc2.9-991111b",
+  "as": "ee-gcc2.9-991111/ee/bin/as",
+  "cpp": "ee-gcc2.9-991111a/bin/ee-gcc",
+  "cflags": "-O2 -g -G0",
+  "asflags": "-g -G0",
+  "original": "C:\\Work\\psx2\\pm2001",
+  "workdir": "",
+  "encoding": "cp1252"
+}

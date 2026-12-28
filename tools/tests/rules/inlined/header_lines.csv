@@ -1,0 +1,10 @@
+header,line,instructions,not_from_c
+ai/ai_row.c,10,1,0
+ai/ai_row.c,12,26,26
+ai/ai_row.c,20,2,2
+ai/ai_row.c,30,4,0
+ai/ai_row.c,32,2,2
+ai/ai_row.c,40,2,2
+ai/ai_row.c,50,2,2
+ai/ai_row.c,60,2,2
+ai/ai_oth.c,70,2,2

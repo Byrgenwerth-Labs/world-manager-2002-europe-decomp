@@ -1,0 +1,2 @@
+file,address,text,evidence
+ko/stadium.c,0x00378578,\STAD\MODELS\WORLD%dN.PS2;1,"no code reads it. It stands behind the text ""WORLD%d.PS2;1"" of InitStadiumDrawing and in front of those of its textures, where the lines 1303 to 1315 have no code: the goal of a match in the dark, behind a test that the compiler could decide by itself. What the test was can not be seen. World Challenge has the same"

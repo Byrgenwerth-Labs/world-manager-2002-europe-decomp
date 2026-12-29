@@ -1,12 +1,44 @@
-# Sven-Goeran Eriksson's World Manager 2002 decompilation (Europe, build of 2002-05-30)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="World Manager 2002. Europe, a build of May 2002. Some lines leave no trace. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of Sven-Goeran Eriksson's World Manager 2002*<br>
+*(PlayStation 2, Europe): C that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [what the code revealed](NOTES.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of **Sven-Goeran Eriksson's World Manager 2002** for the PlayStation 2, SLES-50794, in the build of 30 May 2002: a football manager game whose matches can be watched and played in 3D. Its executable still has the debug info, so types, names, source files and lines are the originals. It is C, and optimised.
 
 **State: finished but for 31 functions.** 3,355 of the 3,386 C functions of the game's own code compile to the original's bytes, 994,436 of 1,034,504 bytes (96.13 %). The others stand in `notes/open/`, each with what still differs. Five more functions, 684 bytes, are assembly for vector unit 0 in the original. They aren't written.
 
-It shares much code with [World Challenge](https://github.com/lemiur/world-challenge-europe-decomp), the same developer's game of a month before, whose source comes from the same tree: 1,024 functions have a name that is there, too, and 368 of them gave this game's bytes without any change.
+It shares much code with [World Challenge](https://github.com/Byrgenwerth-Labs/world-challenge-europe-decomp), the same developer's game of a month before, whose source comes from the same tree: 1,024 functions have a name that is there, too, and 368 of them gave this game's bytes without any change.
 
 In 17 of the 31 open functions no instruction differs. A statement of the original left so little behind there that several different ones give the same code, and nothing tells which one is right. The source would have to guess, so they stay open:
+
+<details>
+<summary><b>The open functions</b></summary>
 
 | Open function | File | Bytes | Differs in | What |
 |---|---|---|---|---|
@@ -42,18 +74,18 @@ In 17 of the 31 open functions no instruction differs. A statement of the origin
 | DoDiet | `pmw2/fitness.c` | 860 | 0 of 215 | what was divided by 100 can't be seen |
 | CalcPotentialImprovement | `pmw2/training.c` | 596 | 0 of 149 | three statements are guesses |
 
+</details>
+
 An instruction that stands at another place counts twice, once where it is missing and once where it is too much, so 8 of 7 is possible. A function that matches can still have a form that is a guess: NOTES.md, "Accepted forms", has each of them with its evidence.
 
 NOTES.md says how the compiler was found, what the executable holds, which odd forms the source has and why, and what is still open.
 
-No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts and tables that stand in the code are here, because the source doesn't match without them. They belong to their owners.
-This is an unofficial project, not connected with the game's developer or publishers, or with anybody whose name it uses.
+<a id="setup"></a>
 
-## What counts
-
-3,391 functions, 1,035,188 bytes, in 145 C files, five of the functions assembly, and 13 more files that hold only variables: all of the game's own code. GCC's library, newlib and Sony's libraries are left out (NOTES.md, "What the executable holds").
-
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put the game's executable, `SLES_507.94`, in `orig/` (7,503,447 bytes). SHA-1: `ec3b14165d519939233f2ed5f7063ac4b863ac8b`
 2. Unpack these three compilers into folders of their names under one folder in WSL, and enter it as "compilers" in `config/toolchain.json`, or set `HH_COMPILERS` in both Windows and WSL:
@@ -71,7 +103,12 @@ This is an unofficial project, not connected with the game's developer or publis
 
 You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
 
-## Working on a function
+<a id="working-on-a-function"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Working on a function" width="100%">
+</picture>
 
 ```
 python tools/show.py GetTextAddr                # instructions with source lines, variables with registers
@@ -99,7 +136,27 @@ build/bin/rules                                 # check src/ against the source 
 
 A function counts as matched when its length and every instruction are identical, every address points at the same function, variable or constant as in the original, and it declares the same static variables. It must also pass the [match] rules (`rules`); until then it stands in `notes/open/`, not in `src/`.
 
-## Compiler
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->3,355 of 3,386 functions matched (99.08%), 994,436 of 1,034,504 bytes (96.13%).
+
+</details>
+<details>
+<summary><b>What counts</b></summary>
+
+3,391 functions, 1,035,188 bytes, in 145 C files, five of the functions assembly, and 13 more files that hold only variables: all of the game's own code. GCC's library, newlib and Sony's libraries are left out (NOTES.md, "What the executable holds").
+
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -108,7 +165,9 @@ A function counts as matched when its length and every instruction are identical
 | Preprocessor | Sony's `2.9-ee-991111a` |
 | Flags | `-O2 -g -G0` for all files, assembler `-g -G0` |
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -127,7 +186,9 @@ A function counts as matched when its length and every instruction are identical
 | `NOTES.md` | what is known about the game and the compiler, and what is open |
 | `AGENTS.md` | the source rules |
 
-## Is the comparison to be trusted?
+</details>
+<details>
+<summary><b>Is the comparison to be trusted?</b></summary>
 
 There are two comparers, `tools/compare.py` and `build/bin/match`, written apart from each other. Two programs test them; run `tools/compare.py` first:
 
@@ -138,8 +199,25 @@ wsl.exe -e build/bin/mutate -s src              # plant mistakes in the source, 
 
 NOTES.md, "Tests of the tools", says what came out.
 
-The tools have tests of their own: `bash tools/selftest.sh FOLDER`, in WSL, where FOLDER is that of [Hard Hitter Tennis's decompilation](https://github.com/lemiur/hard-hitter-tennis-decomp), the project they come from. They need that game's executable in its `orig/`, and its compiler, `ee-gcc2.96`, beside this game's. One part of them plants mistakes in a copy of World Challenge's decompilation: `HH_PLANT` is its folder in WSL, with the executable in its `orig/`; without it `worldchallenge-decomp` beside this folder is taken.
+The tools have tests of their own: `bash tools/selftest.sh FOLDER`, in WSL, where FOLDER is that of [Hard Hitter Tennis's decompilation](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp), the project they come from. They need that game's executable in its `orig/`, and its compiler, `ee-gcc2.96`, beside this game's. One part of them plants mistakes in a copy of World Challenge's decompilation: `HH_PLANT` is its folder in WSL, with the executable in its `orig/`; without it `worldchallenge-decomp` beside this folder is taken.
 
-## Credits
+</details>
+<details>
+<summary><b>Credits</b></summary>
 
-The tools come from the earlier projects of the same series, [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp) first, by way of [World Challenge](https://github.com/lemiur/world-challenge-europe-decomp), whose source helped with this one.
+The tools come from the earlier projects of the same series, [Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp) first, by way of [World Challenge](https://github.com/Byrgenwerth-Labs/world-challenge-europe-decomp), whose source helped with this one.
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts and tables that stand in the code are here, because the source doesn't match without them. They belong to their owners.
+This is an unofficial project, not connected with the game's developer or publishers, or with anybody whose name it uses.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>

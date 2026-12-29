@@ -144,9 +144,11 @@ A function counts as matched when its length and every instruction are identical
 
 <img src="docs/status.svg" alt="Progress map" width="780">
 
-<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`. `python tools/progress_report.py FILE` writes the same figures as an objdiff report, which [ByteMatch](https://bytematch.dev) reads.</sub>
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`. `python tools/progress_report.py FILE` writes an objdiff report for [ByteMatch](https://bytematch.dev); it counts every function, the libraries included.</sub>
 
 <!-- status:figures -->3,355 of 3,386 functions matched (99.08%), 994,436 of 1,034,504 bytes (96.13%).
+
+<!-- whole:figures -->With the libraries that the program contains: 3,355 of 4,054 functions (82.76%), 994,436 of 1,167,160 bytes (85.20%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/world-manager-2002-europe-decomp) shows these.
 
 <!-- linked:figures -->Linked: 72 of 145 files, 257,424 of 1,035,188 bytes (24.87%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -154,7 +156,7 @@ A function counts as matched when its length and every instruction are identical
 <details>
 <summary><b>What is missing</b></summary>
 
-The map and the figures count the code that this project decompiles: 1,034,504 of the 1,178,888 bytes of code in the executable (88%). The rest isn't here:
+The map and the first line of figures count the code of `src/`: 1,034,504 of the 1,178,888 bytes of code in the executable (88%). The rest isn't here:
 
 | What | Functions | Bytes | |
 |---|---|---|---|

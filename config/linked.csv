@@ -1,0 +1,146 @@
+file,bytes,linked,why
+dbugfunc.c,2776,yes,
+disk.c,7432,no,1 functions are not in its object
+football.c,5884,yes,
+funcs.c,36392,no,2 functions are not in its object
+funcs2.c,1616,yes,
+gameinfo.c,1620,yes,
+gfxlib/debug.c,292,yes,
+gfxlib/file.c,2516,yes,
+gfxlib/memory.c,5892,yes,
+gfxlib/ps2_pad.c,1516,no,.text: 15 of 382 words differ
+gfxlib/timerint.c,776,yes,
+ko/animator.c,908,no,.text: 2 of 230 words differ
+ko/extras.c,6532,no,.data: 1 of 17 words differ; .text: 54 of 1646 words differ
+ko/game.c,1616,yes,
+ko/game_log.c,18956,no,.text: 30 of 4756 words differ
+ko/global.c,5944,no,1 functions are not in its object
+ko/global98.c,59432,no,2 functions are not in its object
+ko/highlite.c,404,yes,
+ko/igevents.c,916,no,.text: 1 of 232 words differ
+ko/igmcont.c,1208,yes,
+ko/initgame.c,4824,no,.text: 5 of 1208 words differ
+ko/interact.c,1580,yes,
+ko/keepers.c,31912,no,.text: 186 of 8001 words differ
+ko/ko4_ball.c,13568,no,1 functions are not in its object
+ko/manager3.c,11936,no,.text: 5 of 2996 words differ
+ko/message.c,892,yes,
+ko/motions.c,320,yes,
+ko/players.c,93016,no,1 functions are not in its object
+ko/polyman.c,22704,no,1 functions are not in its object
+ko/ps2cam.c,4932,yes,
+ko/ps2ware.c,2256,yes,
+ko/scanner.c,9860,no,.text: 1 of 2468 words differ
+ko/stadium.c,16064,no,.rodata: 207 of 422 words differ; .text: 28 of 4026 words differ
+ko/tactics.c,16292,yes,
+ko/vu0.c,1236,no,5 functions are not in its object
+ko/watch.c,11360,no,.text: 25 of 2850 words differ
+main.c,80,yes,
+martmenu/p_pause.c,5732,no,1 functions are not in its object
+martmenu/s_mn0.c,13304,no,1 functions are not in its object
+martmenu/s_mn1.c,5848,no,.text: 2 of 1467 words differ
+martmenu/s_mn2.c,3248,no,.text: 2 of 818 words differ
+martmenu/s_mn3.c,4808,no,.text: 2 of 1202 words differ
+martmenu/s_mn4.c,4136,yes,
+martmenu/s_mn6.c,9700,yes,
+martmenu/s_mn8.c,2212,yes,
+mathfunc.c,4500,yes,
+menus/a_mn1.c,3272,no,.data: 7 of 304 words differ; .rodata: 12 of 12 words differ; .text: overlaps another file
+menus/a_mn2.c,4592,no,.text: 14 of 1158 words differ
+menus/a_mn3.c,620,yes,
+menus/c_mn17.c,3408,no,.text: 1 of 856 words differ
+menus/c_mn22.c,6508,no,.text: 1 of 1635 words differ
+menus/dbug_mn5.c,7132,yes,
+menus/dgraph.c,3808,yes,
+menus/exmenu.c,34216,yes,
+menus/g_mn0.c,13176,no,.text: 30 of 3310 words differ
+menus/g_mn1.c,4120,no,.text: 1 of 1034 words differ
+menus/g_mn2.c,3780,yes,
+menus/g_mn3.c,3204,no,.text: 1 of 805 words differ
+menus/g_mn6.c,1288,yes,
+menus/j_mn13.c,2288,no,.text: 2 of 576 words differ
+menus/j_mn17.c,1040,yes,
+menus/j_mn19.c,2560,yes,
+menus/j_mn2.c,11076,no,1 functions are not in its object
+menus/j_mn20.c,9704,no,.text: 2 of 2438 words differ
+menus/j_mn21.c,7544,no,1 functions are not in its object
+menus/j_mn24.c,10892,no,.text: 2 of 2733 words differ
+menus/j_mn28.c,2984,yes,
+menus/j_mn4.c,4056,yes,
+menus/j_mn6.c,4944,no,1 functions are not in its object
+menus/j_mn7.c,8812,no,.text: 2 of 2228 words differ
+menus/kittab.c,2532,yes,
+menus/m_mn0.c,516,yes,
+menus/m_mn10.c,2716,no,1 functions are not in its object
+menus/m_mn11.c,2872,yes,
+menus/m_mn12.c,3656,no,.text: 3 of 919 words differ
+menus/m_mn13.c,2804,yes,
+menus/m_mn14.c,3628,yes,
+menus/m_mn15.c,2428,no,.text: 2 of 617 words differ
+menus/m_mn16.c,1680,yes,
+menus/m_mn17.c,1396,no,.text: overlaps another file
+menus/m_mn18.c,6112,no,1 functions are not in its object
+menus/m_mn19.c,4900,yes,
+menus/m_mn2.c,5004,yes,
+menus/m_mn20.c,4008,yes,
+menus/m_mn22.c,804,yes,
+menus/m_mn23.c,784,no,.text: overlaps another file
+menus/m_mn24.c,2068,yes,
+menus/m_mn25.c,3264,yes,
+menus/m_mn28.c,1968,no,.text: 1 of 499 words differ
+menus/m_mn29.c,2760,no,1 functions are not in its object
+menus/m_mn30.c,23012,no,2 functions are not in its object
+menus/m_mn31.c,9276,no,1 functions are not in its object
+menus/m_mn32.c,5656,yes,
+menus/m_mn36.c,3532,no,.text: 20 of 885 words differ
+menus/m_mn37.c,3748,yes,
+menus/m_mn4.c,9244,no,.text: 6 of 2321 words differ
+menus/m_mn41.c,2752,yes,
+menus/m_mn42.c,1264,no,.text: 8 of 317 words differ
+menus/m_mn48.c,3112,yes,
+menus/m_mn5.c,1504,yes,
+menus/m_mn7.c,5700,no,.text: 5 of 1434 words differ
+menus/m_mn8.c,2344,yes,
+menus/m_mn9.c,6080,no,.data: 13 of 381 words differ; .rodata: 15 of 15 words differ; .text: overlaps another file
+menus/machine.c,20156,no,.text: 42 of 5083 words differ
+menus/menucont.c,8708,no,.text: 7 of 2187 words differ
+menus/menups2.c,13220,no,.text: 1 of 3328 words differ
+menus/mfunc.c,4968,yes,
+menus/outmenu.c,2896,yes,
+menus/polyman.c,772,no,.text: 6 of 193 words differ
+menus/predict1.c,25476,no,1 functions are not in its object
+menus/predict2.c,12656,yes,
+menus/predict3.c,584,yes,
+menus/ps2event.c,1288,yes,
+menus/s_mn0.c,1968,yes,
+menus/s_mn13.c,3916,no,.text: 7 of 988 words differ
+menus/s_mn17.c,1772,no,.text: 1 of 443 words differ
+menus/s_mn18.c,8,yes,
+menus/s_mn20.c,164,no,.text: overlaps another file
+menus/s_mn22.c,340,no,.text: 1 of 85 words differ
+menus/s_mn23.c,408,no,.text: 2 of 102 words differ
+menus/s_mn7.c,1504,yes,
+menus/search.c,7912,no,.text: overlaps another file
+menus/shortlst.c,704,yes,
+menus/sort.c,4580,yes,
+menus/statmenu.c,96,yes,
+menus/tactics.c,936,yes,
+menus/trngmenu.c,1696,yes,
+menus/w_mn1.c,4124,no,.text: 5 of 1036 words differ
+menutext.c,1048,no,.bss: its place is not known
+newdisk.c,2724,yes,
+newfile.c,724,yes,
+pmenu.c,6100,yes,
+pmenusys.c,4360,yes,
+pmw/access.c,18196,no,2 functions are not in its object
+pmw/buildplr.c,16816,yes,
+pmw/dataconv.c,2260,yes,
+pmw/fixture.c,14656,no,2 functions are not in its object
+pmw/managers.c,20924,no,1 functions are not in its object
+pmw/play.c,23148,no,1 functions are not in its object
+pmw/players.c,4456,no,.text: 8 of 1117 words differ
+pmw2/fitness.c,8468,no,2 functions are not in its object
+pmw2/training.c,38984,no,2 functions are not in its object
+replay.c,556,yes,
+sound.c,2096,yes,
+textmess.c,1724,yes,

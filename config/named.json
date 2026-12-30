@@ -522,7 +522,7 @@
   {
     "files": [
       "named/shared/sony/12/crt0/crt0.c",
-      "named/shared/sony/12/libcdvd/cdvd.c",
+      "named/shared/sony/12/libcdvd/eecdvd.c",
       "named/shared/sony/12/libmc/libmc.c",
       "named/shared/sony/12/libpad/libpad.c"
     ],
@@ -536,7 +536,9 @@
   },
   {
     "files": [
-      "named/shared/sony/13/libkernl/iopreset.c"
+      "named/shared/sony/13/libkernl/diei.c",
+      "named/shared/sony/13/libkernl/iopreset.c",
+      "named/shared/sony/13/libkernl/sifcmd.c"
     ],
     "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
     "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",

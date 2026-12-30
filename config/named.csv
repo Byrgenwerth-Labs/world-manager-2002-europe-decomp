@@ -2,7 +2,7 @@ address,size,name,file,state,right
 0x00100008,172,_start,named/shared/sony/12/crt0/crt0.c,differs,90.7
 0x001FE3E8,400,sceGsResetGraph,named/shared/sony/04/libgraph/reset/graphdev.c,match,
 0x001FE578,12,sceGsGetGParam,named/shared/sony/04/libgraph/reset/graphdev.c,match,
-0x001FE588,104,sceGsResetPath,named/shared/sony/04/libgraph/graphdev.c,differs,42.3
+0x001FE588,104,sceGsResetPath,named/shared/sony/04/libgraph/graphdev.c,differs,96.2
 0x001FE5F0,484,sceGsSetDefDrawEnv,named/shared/sony/06/libgraph/graphdev.c,match,
 0x001FE8C0,664,sceGsSetDefDBuff,named/shared/sony/04/libgraph/graphdev.c,match,
 0x001FEB58,92,sceGsSwapDBuff,named/shared/sony/04/libgraph/graphdev.c,match,
@@ -44,11 +44,11 @@ address,size,name,file,state,right
 0x00200E58,12,sceDevVu0GetTpc,named/shared/sony/03/libdev/devvu0.c,match,
 0x00200E68,224,sceDevVu0GetCnd,named/shared/sony/08/libdev/devvu0.c,match,
 0x00200F48,364,sceDevVu0PutCnd,named/shared/sony/08/libdev/devvu0.c,match,
-0x002010B8,36,sceDevVif0Reset,named/shared/sony/04/libdev/devvif0.c,differs,33.3
+0x002010B8,36,sceDevVif0Reset,named/shared/sony/04/libdev/devvif0.c,match,
 0x002010E0,104,sceDevVif0Pause,named/shared/sony/04/libdev/devvif0.c,match,
 0x00201148,60,sceDevVif0Continue,named/shared/sony/04/libdev/devvif0.c,match,
-0x00201188,32,sceDevVif0PutErr,named/shared/sony/04/libdev/devvif0.c,differs,37.5
-0x002011A8,16,sceDevVif0GetErr,named/shared/sony/04/libdev/devvif0.c,differs,0.0
+0x00201188,32,sceDevVif0PutErr,named/shared/sony/04/libdev/devvif0.c,match,
+0x002011A8,16,sceDevVif0GetErr,named/shared/sony/04/libdev/devvif0.c,match,
 0x002011B8,80,sceDevVif0Sync,named/shared/sony/04/libdev/devvif0.c,match,
 0x00201208,384,sceDevVif0GetCnd,named/shared/sony/04/libdev/devvif0.c,match,
 0x00201388,92,sceDevVif0PutFifo,named/shared/sony/04/libdev/devvif0.c,match,
@@ -149,7 +149,13 @@ address,size,name,file,state,right
 0x002055E8,276,sqrtf,named/shared/newlib/0/libm/math/wf_sqrt.c,match,
 0x00205700,1484,__ieee754_acos,named/shared/newlib/0/libm/math/e_acos.c,match,
 0x00205CD0,820,__ieee754_atan2,named/shared/newlib/0/libm/math/e_atan2.c,match,
+0x00206008,1308,__ieee754_rem_pio2,named/shared/newlib/0/libm/math/e_rem_pio2.c,match,
+0x00206528,772,__ieee754_sqrt,named/shared/newlib/0/libm/math/e_sqrt.c,match,
+0x00206830,744,__ieee754_atan2f,named/shared/newlib/0/libm/math/ef_atan2.c,match,
+0x00206B18,800,__ieee754_logf,named/shared/newlib/0/libm/math/ef_log.c,match,
 0x00206E40,992,__ieee754_rem_pio2f,named/shared/newlib/0/libm/math/ef_rem_pio2.c,match,
+0x00207220,308,__ieee754_sqrtf,named/shared/newlib/0/libm/math/ef_sqrt.c,match,
+0x00207358,588,__kernel_cos,named/shared/newlib/0/libm/math/k_cos.c,match,
 0x002075A8,2920,__kernel_rem_pio2,named/shared/newlib/0/libm/math/k_rem_pio2.c,match,
 0x00208110,468,__kernel_sin,named/shared/newlib/0/libm/math/k_sin.c,match,
 0x002082E8,344,__kernel_cosf,named/shared/newlib/0/libm/math/kf_cos.c,match,
@@ -157,9 +163,11 @@ address,size,name,file,state,right
 0x00208D90,260,__kernel_sinf,named/shared/newlib/0/libm/math/kf_sin.c,match,
 0x00208E98,1036,atan,named/shared/newlib/0/libm/math/s_atan.c,match,
 0x002092A8,52,fabs,named/shared/newlib/0/libm/math/s_fabs.c,match,
+0x002092E0,472,floor,named/shared/newlib/0/libm/math/s_floor.c,match,
 0x002094B8,56,isnan,named/shared/newlib/0/libm/math/s_isnan.c,match,
 0x002094F0,36,matherr,named/shared/newlib/0/libm/common/s_matherr.c,match,
 0x00209518,436,scalbn,named/shared/newlib/0/libm/common/s_scalbn.c,match,
+0x002096D0,680,atanf,named/shared/newlib/0/libm/math/sf_atan.c,match,
 0x00209978,24,fabsf,named/shared/newlib/0/libm/math/sf_fabs.c,match,
 0x00209998,228,floorf,named/shared/newlib/0/libm/math/sf_floor.c,match,
 0x00209A80,36,isnanf,named/shared/newlib/0/libm/math/sf_isnan.c,match,
@@ -180,6 +188,7 @@ address,size,name,file,state,right
 0x0020A818,108,sceCdSyncS,named/shared/sony/12/libcdvd/cdvd.c,match,
 0x0020ACD8,504,sceCdDiskReady,named/shared/sony/12/libcdvd/cdvd.c,differs,96.0
 0x0020AED0,196,sceCdMmode,named/shared/sony/12/libcdvd/cdvd.c,match,
+0x0020B5D0,212,sceSdRemoteCallbackInit,named/shared/sony/09/libsdr/sdr_cb.c,match,
 0x0020B7F0,84,__do_global_dtors,named/shared/newlib/0/libgcc/libgcc2.c,match,
 0x0020B848,176,__do_global_ctors,named/shared/newlib/0/libgcc/libgcc2.c,match,
 0x0020B8F8,28,__main,named/shared/newlib/0/libgcc/libgcc2.c,match,
@@ -191,7 +200,10 @@ address,size,name,file,state,right
 0x0020C1C8,244,__fixunssfdi,named/shared/newlib/0/libgcc/_fixunssfdi.c,match,
 0x0020C2C0,152,__floatdidf,named/shared/newlib/0/libgcc/_floatdidf.c,match,
 0x0020C358,224,__floatdisf,named/shared/newlib/0/libgcc/_floatdisf.c,match,
+0x0020C438,1640,__moddi3,named/shared/newlib/0/libgcc/_moddi3.c,match,
 0x0020CAA0,96,__muldi3,named/shared/newlib/0/libgcc/_muldi3.c,match,
+0x0020CB00,1488,__udivdi3,named/shared/newlib/0/libgcc/_udivdi3.c,match,
+0x0020D0D0,1344,__umoddi3,named/shared/newlib/0/libgcc/_umoddi3.c,match,
 0x0020D610,300,__pack_d,named/shared/newlib/0/libgcc/dp-bit.c,match,
 0x0020D740,156,__unpack_d,named/shared/newlib/0/libgcc/dp-bit.c,differs,97.4
 0x0020D7E0,576,_fpadd_parts,named/shared/newlib/0/libgcc/dp-ops.c,match,
@@ -234,8 +246,12 @@ address,size,name,file,state,right
 0x0020F238,16,free,named/shared/newlib/3/libc/stdlib/malloc.c,match,
 0x0020F248,596,malloc_extend_top,named/shared/newlib/3/libc/stdlib/mallocr.c,match,
 0x0020F4A0,1912,_malloc_r,named/shared/newlib/3/libc/stdlib/mallocr.c,match,
+0x0020FC18,176,memcpy,named/shared/sony/02/libc/memcpy.c,match,
+0x0020FCC8,260,memmove,named/shared/sony/03/libc/memmove.c,match,
+0x0020FDCC,192,memset,named/shared/sony/04/libc/memset.c,match,
 0x0020FE90,4,__malloc_lock,named/shared/newlib/2/libc/stdlib/mlock.c,match,
 0x0020FE98,4,__malloc_unlock,named/shared/newlib/2/libc/stdlib/mlock.c,match,
+0x0020FF50,2596,qsort,named/shared/newlib/3/libc/stdlib/qsort.c,match,
 0x00210978,16,srand,named/shared/newlib/0/libc/stdlib/rand.c,match,
 0x00210988,48,rand,named/shared/newlib/0/libc/stdlib/rand.c,match,
 0x002109B8,92,_sbrk_r,named/shared/newlib/2/libc/reent/sbrkr.c,match,
@@ -290,6 +306,7 @@ address,size,name,file,state,right
 0x00216508,108,_mprec_log10,named/shared/newlib/3/libc/stdlib/mprec.c,match,
 0x00216578,96,_read_r,named/shared/newlib/2/libc/reent/readr.c,match,
 0x002165D8,72,isinf,named/shared/newlib/2/libm/math/s_isinf.c,match,
+0x00216620,188,_calloc_r,named/shared/newlib/2/libc/stdlib/callocr.c,match,
 0x002166E0,92,_fstat_r,named/shared/newlib/2/libc/reent/fstatr.c,match,
 0x00216740,12,RFU000_FullReset,named/shared/sony/01/libkernl/klib.c,match,
 0x00216750,12,ResetEE,named/shared/sony/01/libkernl/klib.c,match,
@@ -437,7 +454,7 @@ address,size,name,file,state,right
 0x002171A0,8,close,named/shared/sony/05/libkernl/glue.c,match,
 0x002171A8,8,ioctl,named/shared/sony/05/libkernl/glue.c,match,
 0x002171B0,8,lseek,named/shared/sony/05/libkernl/glue.c,match,
-0x002171B8,172,sbrk,named/shared/sony/05/libkernl/glue.c,differs,51.2
+0x002171B8,172,sbrk,named/shared/sony/05/libkernl/glue.c,match,
 0x00217268,8,isatty,named/shared/sony/05/libkernl/glue.c,match,
 0x00217270,20,fstat,named/shared/sony/05/libkernl/glue.c,match,
 0x00217288,8,getpid,named/shared/sony/05/libkernl/glue.c,match,
@@ -470,7 +487,7 @@ address,size,name,file,state,right
 0x00218250,52,serialPutchar,named/shared/sony/04/libkernl/kprintf.c,match,
 0x00218288,144,ftoi,named/shared/sony/04/libkernl/kprintf.c,match,
 0x00218318,360,printfloat,named/shared/sony/04/libkernl/kprintf.c,match,
-0x00218480,1524,_printf,named/shared/sony/04/libkernl/kprintf.c,differs,4.7
+0x00218480,1524,_printf,named/shared/sony/04/libkernl/kprintf.c,differs,92.4
 0x00218A48,56,kprintf,named/shared/sony/04/libkernl/kprintf.c,match,
 0x00218A80,96,scePrintf,named/shared/sony/04/libkernl/kprintf.c,match,
 0x00218AE0,28,_set_sreg,named/shared/sony/02/libkernl/sifcmd.c,match,
@@ -574,3 +591,4 @@ address,size,name,file,state,right
 0x0021EC48,36,sceDeci2ExLock,named/shared/sony/05/libkernl/deci2.c,match,
 0x0021EC70,36,sceDeci2ExUnLock,named/shared/sony/05/libkernl/deci2.c,match,
 0x0021EC98,36,kputs,named/shared/sony/05/libkernl/deci2.c,match,
+0x0021ECBC,148,memcmp,named/shared/sony/02/libc/memcmp.c,match,
